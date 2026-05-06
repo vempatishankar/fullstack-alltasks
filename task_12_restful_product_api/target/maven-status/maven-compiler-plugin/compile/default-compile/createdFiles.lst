@@ -1,0 +1,5 @@
+com\vtu26102\task12\entity\vtu26102_task_12_Product.class
+com\vtu26102\task12\vtu26102_task_12_MainApp.class
+com\vtu26102\task12\controller\vtu26102_task_12_ProductController.class
+com\vtu26102\task12\repository\vtu26102_task_12_ProductRepository.class
+com\vtu26102\task12\service\vtu26102_task_12_ProductService.class
